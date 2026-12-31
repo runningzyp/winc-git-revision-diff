@@ -1,0 +1,93 @@
+{
+  "$schema": "https://winc.si/schema/plugin.schema.json",
+  "manifestVersion": 1,
+  "type": "code",
+  "id": "runningzyp.git-revision-diff",
+  "name": "%plugin.name%",
+  "description": "%plugin.description%",
+  "version": "1.0.0",
+  "winc": ">=0.4.0",
+  "license": "MIT",
+  "permissions": [
+    {
+      "kind": "process",
+      "command": "python3"
+    },
+    {
+      "kind": "process",
+      "command": "py"
+    },
+    {
+      "kind": "file",
+      "scope": "all"
+    }
+  ],
+  "main": {
+    "command": {
+      "default": "python3 ${plugin:dir}/main.py",
+      "windows": "py ${plugin:dir}/main.py"
+    }
+  },
+  "contributes": {
+    "buttons": [
+      {
+        "command": "main:runningzyp.git-revision-diff.next",
+        "where": "toolbar",
+        "title": "%button.next%",
+        "icon": "icons/git-next.svg"
+      },
+      {
+        "command": "main:runningzyp.git-revision-diff.working",
+        "where": "toolbar",
+        "title": "%button.working%",
+        "icon": "icons/git-working.svg"
+      },
+      {
+        "command": "main:runningzyp.git-revision-diff.prev",
+        "where": "toolbar",
+        "title": "%button.prev%",
+        "icon": "icons/git-prev.svg"
+      }
+    ],
+    "menus": [
+      {
+        "command": "main:runningzyp.git-revision-diff.prev",
+        "where": [
+          "editor",
+          "tab"
+        ],
+        "title": "%menu.prev%"
+      },
+      {
+        "command": "main:runningzyp.git-revision-diff.working",
+        "where": [
+          "editor",
+          "tab"
+        ],
+        "title": "%menu.working%"
+      },
+      {
+        "command": "main:runningzyp.git-revision-diff.next",
+        "where": [
+          "editor",
+          "tab"
+        ],
+        "title": "%menu.next%"
+      }
+    ],
+    "keybindings": [
+      {
+        "key": "alt+[",
+        "command": "main:runningzyp.git-revision-diff.prev"
+      },
+      {
+        "key": "alt+]",
+        "command": "main:runningzyp.git-revision-diff.next"
+      },
+      {
+        "key": "shift+alt+[",
+        "command": "main:runningzyp.git-revision-diff.working"
+      }
+    ]
+  }
+}

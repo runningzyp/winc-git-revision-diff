@@ -1,0 +1,10 @@
+{
+  "plugin.name": "Git 历史版本对比 (GitLens 风格)",
+  "plugin.description": "在工具栏提供类似 GitLens 的上一版本 / 与工作区对比 / 下一版本按钮，支持在 Diff 标签页内连续翻阅文件提交历史。",
+  "button.prev": "Git：与上一版本比较 (⌥[)",
+  "button.working": "Git：与当前工作区比较 (⇧⌥[)",
+  "button.next": "Git：与下一版本比较 (⌥])",
+  "menu.prev": "Git 历史对比：上一版本",
+  "menu.working": "Git 历史对比：与当前工作区比较",
+  "menu.next": "Git 历史对比：下一版本"
+}

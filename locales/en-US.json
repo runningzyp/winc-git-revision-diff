@@ -1,0 +1,10 @@
+{
+  "plugin.name": "Git Revision Diff (GitLens Style)",
+  "plugin.description": "GitLens-style toolbar buttons (Previous / Working / Next) to step through a file's Git commit history inside a native Winc diff tab.",
+  "button.prev": "Git: Compare with Previous Revision (Alt+[)",
+  "button.working": "Git: Compare with Working File (Shift+Alt+[)",
+  "button.next": "Git: Compare with Next Revision (Alt+])",
+  "menu.prev": "Git Revision Diff: Previous Revision",
+  "menu.working": "Git Revision Diff: Compare with Working File",
+  "menu.next": "Git Revision Diff: Next Revision"
+}
